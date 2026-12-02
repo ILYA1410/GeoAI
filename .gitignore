@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vs/
+.env
+.env.*
+*.xlsx
+*.xls
+*.dat
+*.zmap
+*.ipynb

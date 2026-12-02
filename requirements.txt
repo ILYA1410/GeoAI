@@ -1,0 +1,11 @@
+PyQt5==5.15.11
+geopandas>=1,<2
+matplotlib>=3.8,<4
+matplotlib-scalebar>=0.8,<1
+numpy>=1.26,<3
+openpyxl>=3.1,<4
+pandas>=2.2,<3
+scikit-learn>=1.5,<2
+xlrd>=2,<3
+xgboost>=2.1,<4
+zmapio==0.8.1
